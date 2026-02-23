@@ -1,0 +1,16 @@
+{
+  "name": "groan-profile",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "mkdir -p dist && cp index.html dist/ && cp -r public/* dist/ 2>/dev/null || true"
+  },
+  "dependencies": {
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4"
+  }
+}
